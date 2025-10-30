@@ -49,7 +49,7 @@ The extension requires access to:
 ## Contact
 
 For questions regarding this privacy policy:
-- **Contact:** Shopee Backend Team
+- **Contact:** Shopee Search Team (BE)
 - **Internal Use Only:** This tool is for authorized Shopee employees only
 
 ## Updates
