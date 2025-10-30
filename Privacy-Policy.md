@@ -35,10 +35,11 @@ The extension also processes the following data locally in your browser for debu
 
 ## Permissions
 
-The extension requires access to:
+The extension requires the following host permission:
 
-- `soup.shopee.io` - For user authentication
-- Shopee domains (PH, SG, MY, ID, TH, VN, TW, BR, MX, CO, CL, PL, AR) - To inject debugging tools and access search API responses
+- `soup.shopee.io` - For user authentication through Shopee's internal authorization system
+
+The extension also uses content scripts with declarative matches to inject debugging tools on Shopee regional domains (PH, SG, MY, ID, TH, VN, TW, BR, MX, CO, CL, PL, AR). These content scripts work in combination with the `activeTab` permission and do not require broad runtime host permissions.
 
 ## Your Control
 
@@ -49,7 +50,7 @@ The extension requires access to:
 ## Contact
 
 For questions regarding this privacy policy:
-- **Contact:** Shopee Search Team (BE)
+- **Contact:** Shopee Backend Team
 - **Internal Use Only:** This tool is for authorized Shopee employees only
 
 ## Updates
